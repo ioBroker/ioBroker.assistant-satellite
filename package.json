@@ -2,7 +2,10 @@
   "name": "iobroker.assistant-satellite",
   "version": "0.3.0",
   "description": "ioBroker adapter that runs a voice satellite for ioBroker.assistant on this host (wake word + mic streaming + TTS playback). Thin wrapper around @iobroker/assistant-satellite.",
-  "author": "ioBroker",
+  "author": {
+    "name": "bluefox",
+    "email": "dogafox@gmail.com"
+  },
   "license": "MIT",
   "keywords": [
     "ioBroker",

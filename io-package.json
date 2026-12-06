@@ -96,7 +96,7 @@
       "zh-cn": "ioBroker.assistant 的语音卫星：唤醒词+麦克风流+口语回复，在此主机上运行。"
     },
     "authors": [
-      "ioBroker"
+      "bluefox <dogafox@gmail.com>"
     ],
     "licenseInformation": {
       "license": "MIT",
