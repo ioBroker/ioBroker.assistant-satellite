@@ -17,7 +17,7 @@
     "node": ">=22"
   },
   "dependencies": {
-    "@iobroker/adapter-core": "^3.4.3",
+    "@iobroker/adapter-core": "^3.5.0",
     "@iobroker/assistant-satellite": "^0.3.0"
   },
   "devDependencies": {
